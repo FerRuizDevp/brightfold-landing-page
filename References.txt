@@ -1,0 +1,5 @@
+Bg-Image:
+https://unsplash.com/photos/river-in-yosemite-valley-at-low-light-NRQV-hBF10M
+
+Favicon: 
+https://www.flaticon.com/free-icon/fintech_17335716?k=1796939171336&log-in=google

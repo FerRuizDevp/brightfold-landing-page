@@ -342,7 +342,7 @@ export default function App() {
           </nav>
         </div>
         <p className="text-sm items-centerleading-5 text-muted-foreground">
-          Concept project, not a real product.
+          © 2026 Brightfold. Concept project, not a real product.
         </p>
       </footer>
     </div>
