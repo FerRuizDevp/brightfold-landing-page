@@ -20,17 +20,13 @@ export default function Nav({
     >
       <a
         href="#top"
-        className="flex-1 text-[22px] font-bold leading-7.5 text-[#0B1F3A]"
+        className="flex-1 text-[22px] font-bold leading-7.5 text-navy"
       >
         {"Brightfold"}
       </a>
       <nav className="hidden items-center gap-8 md:flex">
         {NAV.map((n) => (
-          <a
-            key={n.href}
-            href={n.href}
-            className="text-lg leading-7 text-[#0B1F3A]"
-          >
+          <a key={n.href} href={n.href} className="text-lg leading-7 text-navy">
             {n.label}
           </a>
         ))}
@@ -44,19 +40,12 @@ export default function Nav({
 <header
   className={`flex flex-wrap items-center gap-x-8 gap-y-3 bg-[#dcecfa] py-6 ${px}`}
 >
-  <a
-    href="#top"
-    className="flex-1 text-[22px] font-bold leading-7.5 text-[#0B1F3A]"
-  >
+  <a href="#top" className="flex-1 text-[22px] font-bold leading-7.5 text-navy">
     {"Brightfold"}
   </a>
   <nav className="hidden items-center gap-8 md:flex">
     {NAV.map((n) => (
-      <a
-        key={n.href}
-        href={n.href}
-        className="text-lg leading-7 text-[#0B1F3A]"
-      >
+      <a key={n.href} href={n.href} className="text-lg leading-7 text-navy">
         {n.label}
       </a>
     ))}

@@ -6,7 +6,7 @@ export default function Footer({ px }: { px: string }) {
       className={`flex flex-col gap-12 bg-[#b8f3e1] py-16 lg:py-24 ${px}`}
     >
       <div className="flex flex-wrap items-center gap-8">
-        <span className="flex-1 text-[22px] font-semibold leading-7.5 text-[#0B1F3A]">
+        <span className="flex-1 text-[22px] font-semibold leading-7.5 text-navy">
           Brightfold
         </span>
         <nav className="flex gap-8">
@@ -14,7 +14,7 @@ export default function Footer({ px }: { px: string }) {
             <a
               key={l}
               href="#top"
-              className="text-sm leading-5 text-muted-foreground"
+              className="text-sm leading-5 text-muted-foreground focus-visible:outline-white"
             >
               {l}
             </a>

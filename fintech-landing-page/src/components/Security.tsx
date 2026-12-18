@@ -15,7 +15,7 @@ export default function Security() {
   return (
     <section
       id="security"
-      className={`flex flex-col items-center text-center gap-12 bg-[#0B1F3A] py-16 lg:py-24 ${px}`}
+      className={`flex flex-col items-center text-center gap-12 bg-navy py-16 lg:py-24 ${px}`}
     >
       <h2 className={`${h2} text-white!`}>Your data stays yours.</h2>
       <div className="grid w-full gap-8 md:grid-cols-3">
