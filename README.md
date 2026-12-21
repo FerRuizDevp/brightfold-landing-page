@@ -11,7 +11,7 @@ A responsive landing page for Brightfold, a concept personal-finance app. Built 
 
 ![Desktop view of the Brightfold landing page](docs/desktop.png)
 
-<img src="docs/mobile.png" alt="Mobile view of the Brightfold landing page" width="300" />
+<img src="docs/desktop.png" alt="Mobile view of the Brightfold landing page" width="300" />
 
 ## Highlights
 
