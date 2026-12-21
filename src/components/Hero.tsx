@@ -101,8 +101,7 @@ export default function Hero({
       <div
         className="flex flex-col items-center justify-center gap-4 bg-cover bg-center px-4 py-12 lg:w-1/2 lg:py-24"
         style={{
-          backgroundImage:
-            "linear-gradient(rgba(255,255,255,0.2), rgba(255,255,255,0.2)), url(/phone-bg.webp)",
+          backgroundImage: `linear-gradient(rgba(11,31,58,0.55), rgba(11,31,58,0.55)), url(${import.meta.env.BASE_URL}phone-bg.webp)`,
         }}
       >
         <PhoneMockup />
