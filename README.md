@@ -1,75 +1,34 @@
-# React + TypeScript + Vite
+# Brightfold: Fintech Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page for Brightfold, a concept personal-finance app. Built as a design-to-code sample from a Figma design.
 
-Currently, two official plugins are available:
+**Live page:** https://ferruizdevp.github.io/brightfold-landing-page/
+**Figma design:** [\[add link\]](https://www.figma.com/design/LtZQFBVWbLyBNf9a8b2l8j/Fintech-Landing-Page?node-id=0-1&t=KDD6X9e0bhsZjYNI-1)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> Concept project, not a real product. All data shown is illustrative.
 
-## React Compiler
+## Highlights
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Matched to the Figma design, using CSS variables for colors and the type scale
+- Fully responsive, checked at 390, 768 and 1440 px
+- Keyboard focus styles on all links and buttons
+- Lighthouse scores on the live site (Performance / Accessibility / Best Practices / SEO):
+  - Desktop: 100 / 98 / 100 / 100
+  - Mobile: 98 / 98 / 100 / 100
 
-## Expanding the ESLint configuration
+## Built with
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Vite, React, TypeScript and Tailwind CSS, deployed to GitHub Pages with GitHub Actions.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Components
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+`Nav`, `Hero`, `Steps`, `Features`, `Security`, `GetStarted` and `Footer`, with shared styles and the card component in `shared.tsx`.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Run it locally
 
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Build for production with `npm run build`, and preview it with `npm run preview`.
